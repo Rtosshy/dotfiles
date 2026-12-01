@@ -30,6 +30,7 @@
     ../../modules/shared/wezterm
     ../../modules/shared/kitty
     ../../modules/darwin/omniwm
+    ../../modules/darwin/colima
     nvimx.homeModules.nvimx
   ];
 
@@ -61,6 +62,8 @@
       google-cloud-sdk
       terraform
       terraform-ls
+      kind
+      kubectl
       tmux
     ];
   };

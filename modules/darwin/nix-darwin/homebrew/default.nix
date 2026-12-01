@@ -31,7 +31,6 @@
       "claude"
       "chatgpt"
       "wezterm@nightly"
-      "docker-desktop"
       "notion"
       "tableplus"
       "kitty"
