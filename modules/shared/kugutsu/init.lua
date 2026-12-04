@@ -1,0 +1,2 @@
+-- Kugutsu の設定。書けるオプションは https://github.com/myuron/kugutsu#configuration
+-- Ctrl-b r で再読み込みできる(ただし home-manager switch 後に限る)

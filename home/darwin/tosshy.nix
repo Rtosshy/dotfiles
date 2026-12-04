@@ -21,6 +21,7 @@
     ../../modules/shared/claude
     ../../modules/shared/nvimx
     ../../modules/shared/herdr
+    ../../modules/shared/kugutsu
     ../../modules/shared/lazygit
     ../../modules/shared/starship
     ../../modules/shared/tmux
