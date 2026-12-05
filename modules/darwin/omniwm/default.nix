@@ -24,7 +24,12 @@ in
         followsWindowToMonitor = true;
         moveCrossesMonitorAtEdge = true;
       };
-      workspaceBar.reserveLayoutSpace = true;
+      workspaceBar = {
+        # 普段は隠し、カーソルを画面上端へ寄せたときだけ出す
+        autoHide = true;
+        # 隠れている間はバーの分の余白を確保しない
+        reserveLayoutSpace = false;
+      };
       niri.visibleContainerCount = 4;
 
       hotkeys = omniwm.hotkeys {
