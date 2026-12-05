@@ -25,7 +25,7 @@
       "raycast"
       "slack"
       "zoom"
-      "discord"
+      "vesktop"
       "spotify"
       "google-chrome"
       "claude"
