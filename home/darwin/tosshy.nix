@@ -65,6 +65,7 @@
       terraform-ls
       kind
       kubectl
+      cloudflared
       tmux
     ];
   };
