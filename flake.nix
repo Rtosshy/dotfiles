@@ -29,10 +29,6 @@
       url = "github:mst-mkt/omniwm.nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    kugutsu = {
-      url = "github:myuron/kugutsu";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
