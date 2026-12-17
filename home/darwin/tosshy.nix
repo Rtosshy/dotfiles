@@ -15,10 +15,8 @@
     ../../modules/shared/git
     ../../modules/shared/rust
     ../../modules/shared/haskell
-    ../../modules/shared/codex
     ../../modules/shared/direnv
     ../../modules/shared/emacs
-    ../../modules/shared/claude
     ../../modules/shared/nvimx
     ../../modules/shared/herdr
     ../../modules/shared/lazygit

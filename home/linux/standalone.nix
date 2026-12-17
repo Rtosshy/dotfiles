@@ -17,8 +17,6 @@
     ../../modules/shared/direnv
     ../../modules/shared/lazygit
     ../../modules/shared/starship
-    ../../modules/shared/claude
-    ../../modules/shared/codex
     ../../modules/shared/herdr
     nvimx.homeModules.nvimx
   ];

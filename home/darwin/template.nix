@@ -43,8 +43,6 @@
     ../../modules/shared/direnv
     ../../modules/shared/starship
     ../../modules/shared/lazygit
-    ../../modules/shared/claude
-    ../../modules/shared/codex
     ../../modules/shared/nvimx
     ../../modules/shared/herdr
     ../../modules/shared/wezterm
