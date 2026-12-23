@@ -30,6 +30,7 @@
       "google-chrome"
       "claude"
       "chatgpt"
+      "ghostty"
       "wezterm@nightly"
       "notion"
       "tableplus"

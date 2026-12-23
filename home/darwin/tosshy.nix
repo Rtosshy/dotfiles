@@ -25,6 +25,7 @@
     ../../modules/shared/btop
     ../../modules/shared/spotify-player
     ../../modules/shared/fonts
+    ../../modules/shared/ghostty
     ../../modules/shared/wezterm
     ../../modules/shared/kitty
     ../../modules/darwin/omniwm
