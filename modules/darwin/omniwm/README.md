@@ -1,12 +1,12 @@
 # OmniWM
 
-OmniWM の導入と設定を [mst-mkt/omniwm.nix](https://github.com/mst-mkt/omniwm.nix) に委ねる。このディレクトリが持つのは **意図した設定だけ**(`default.nix` 1枚・スカラー8件 + hotkey 67件)。
+OmniWM の導入と設定を [mst-mkt/omniwm.nix](https://github.com/mst-mkt/omniwm.nix) に委ねる。このディレクトリが持つのは **意図した設定だけ**(`overrides.toml` 1枚・スカラー8件 + hotkey 67件。`default.nix` はそれを `fromTOML` で読むだけ)。
 
 | 何を | 誰が |
 | --- | --- |
 | OmniWM 本体 | flake の `packages.omniwm`(`fetchurl` で upstream のリリース zip)。バージョンは `flake.lock` に固定 |
 | `settings.toml` の完全形 | flake の `settings-defaults.toml`。upstream ソースからの codegen で、CI がバージョン bump と同時に再生成 |
-| 意図した設定 | `default.nix` の `programs.omniwm.settings` |
+| 意図した設定 | `overrides.toml`(`default.nix` が `programs.omniwm.settings` に渡す) |
 | 起動 | flake のモジュールが張る launchd agent(`org.nix-community.home.omniwm`) |
 
 `$HOME/.config/omniwm/settings.toml` は activation 時の生成物であり、リポジトリには持たない。
@@ -25,7 +25,7 @@ flake のモジュールはこれを、`settings` をパッケージ版の defau
 
 ## 設定を変えるとき
 
-`default.nix` の `programs.omniwm.settings` だけを編集する。キー名は [Settings Reference](https://omniwm.app/config/settings-reference/)、hotkey id と既定の binding は flake の [settings-defaults.toml](https://github.com/mst-mkt/omniwm.nix/blob/main/settings-defaults.toml) にある。
+`overrides.toml` だけを編集する。hotkey は `[hotkeys]` テーブルに `"id" = "binding"` で書く。キー名は [Settings Reference](https://omniwm.app/config/settings-reference/)、hotkey id と既定の binding は flake の [settings-defaults.toml](https://github.com/mst-mkt/omniwm.nix/blob/main/settings-defaults.toml) にある。
 
 `inputs.omniwm.lib` に補助関数がある。`hotkeys`(`id = binding` のattrsetをリスト化)のほか、`colors.fromHex` / `appRule` / `workspaces` / `monitorOverride`。
 
@@ -36,7 +36,7 @@ nix flake update omniwm
 nix build '.#homeConfigurations."tosshy@MacBook-V3".activationPackage'
 ```
 
-hotkey id が改名・削除されていればここで落ち、エラーが不明な id を列挙する。落ちたら `default.nix` の該当 id を upstream のリリースノートで確認して直す。
+hotkey id が改名・削除されていればここで落ち、エラーが不明な id を列挙する。落ちたら `overrides.toml` の該当 id を upstream のリリースノートで確認して直す。
 
 `base.toml` を人手で取り直す手順は**不要になった**。defaults はパッケージのバージョンについてくる。
 
