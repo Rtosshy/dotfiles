@@ -47,6 +47,15 @@ description = "run temporary shell"
 name = "tokyo-night"
 auto_switch = false
 
+# Ghostty の透過を活かすため、タブバーなどのパネル背景を塗らずに透明にする
+[theme.custom]
+panel_bg = "reset"
+# 選んでいないタブの背景を透明にする
+surface0 = "reset"
+# 強調色・緑系をパステルグリーンに。選択中の枠線もこの色 (選択中タブの黒い数字が負けないよう少し暗め)
+accent = "#8fd48a"
+green = "#8fd48a"
+
 [ui]
 sidebar_width = 32
 sidebar_min_width = 18
