@@ -6,6 +6,7 @@ return {
       { '<leader>ff', '<cmd>Telescope find_files hidden=true<cr>', desc = 'Telescope find files' },
       { '<leader>fg', '<cmd>Telescope live_grep hidden=true<cr>', desc = 'Telescope live grep' },
       { '<leader>fb', '<cmd>Telescope buffers<cr>', desc = 'Telescope buffers' },
+      { '<leader>fr', '<cmd>Telescope oldfiles<cr>', desc = 'Telescope recent files' },
       { '<leader>fh', '<cmd>Telescope help_tags<cr>', desc = 'Telescope help tags' },
       { '<leader>fG', '<cmd>Telescope git_status<cr>', desc = 'Telescope git status' },
       {
@@ -29,9 +30,21 @@ return {
       },
     },
     opts = {
+      defaults = {
+        mappings = {
+          i = { ['<C-\\>'] = 'select_vertical', ['<C-->'] = 'select_horizontal' },
+          n = { ['<C-\\>'] = 'select_vertical', ['<C-->'] = 'select_horizontal' },
+        },
+      },
       pickers = {
         find_files = { hidden = true },
         live_grep = { additional_args = { '--hidden' } },
+        buffers = {
+          mappings = {
+            i = { ['<C-e>'] = 'delete_buffer' },
+            n = { ['<C-e>'] = 'delete_buffer' },
+          },
+        },
       },
       extensions = { fzf = {} },
     },
