@@ -148,11 +148,11 @@
     "explore-with-ai-nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1798179513,
-        "narHash": "sha256-A9m38AoOJn7yq2pJ11/drBHmAztnv/8SvH+ANsql6H8=",
+        "lastModified": 1798188295,
+        "narHash": "sha256-0HCn8ymK2Jqy6Epv9L7w/IQmX9lKhoUqrvcJ48MHwyQ=",
         "owner": "Rtosshy",
         "repo": "explore-with-ai.nvim",
-        "rev": "e10a67c3965a84b342da1ea48a9004aefac9db67",
+        "rev": "36edf18af70b1a717bf045673a6bdcb2ba8ac549",
         "type": "github"
       },
       "original": {
