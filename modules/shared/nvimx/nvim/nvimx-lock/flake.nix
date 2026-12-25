@@ -41,6 +41,10 @@
       url = "github:sindrets/diffview.nvim";
       flake = false;
     };
+    explore-with-ai-nvim = {
+      url = "github:Rtosshy/explore-with-ai.nvim";
+      flake = false;
+    };
     flash-nvim = {
       url = "github:folke/flash.nvim";
       flake = false;

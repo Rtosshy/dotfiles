@@ -70,8 +70,12 @@ let
       grammar: ''ln -s ${grammar}/parser/*.so "$out/parser/"''
     ) treesitterGrammars}
   '';
+
+  exploreWithAiMcp = import ./explore-with-ai-mcp.nix { inherit pkgs nvimx lockDir; };
 in
 {
+  home.packages = [ exploreWithAiMcp ];
+
   programs.nvimx = {
     enable = true;
     configDir = nvimConfig;

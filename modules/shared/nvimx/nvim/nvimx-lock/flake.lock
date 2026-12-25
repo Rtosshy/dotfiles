@@ -145,6 +145,22 @@
         "type": "github"
       }
     },
+    "explore-with-ai-nvim": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798179513,
+        "narHash": "sha256-A9m38AoOJn7yq2pJ11/drBHmAztnv/8SvH+ANsql6H8=",
+        "owner": "Rtosshy",
+        "repo": "explore-with-ai.nvim",
+        "rev": "e10a67c3965a84b342da1ea48a9004aefac9db67",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Rtosshy",
+        "repo": "explore-with-ai.nvim",
+        "type": "github"
+      }
+    },
     "flash-nvim": {
       "flake": false,
       "locked": {
@@ -461,6 +477,7 @@
         "devdocs-nvim": "devdocs-nvim",
         "diagram-nvim": "diagram-nvim",
         "diffview-nvim": "diffview-nvim",
+        "explore-with-ai-nvim": "explore-with-ai-nvim",
         "flash-nvim": "flash-nvim",
         "friendly-snippets": "friendly-snippets",
         "gitsigns-nvim": "gitsigns-nvim",
